@@ -1,11 +1,12 @@
-# MES forward test - 2026-11-27 10:58 PM ET
+# MES forward test - 2026-11-28 4:46 PM ET
 
 ## Heikin Ashi pullback (watch row 0: R:R 1, start 09:30)
 ```
+  (skipped one 7-day chunk for MES=F: no data returned)
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Heikin Ashi pullback, 1m bars
-Data: MES=F (4657 new bars added to bars_1m.json)
+Data: MES=F (0 new bars added to bars_1m.json)
       2026-09-10 to 2026-11-27 (NY time), 55 trading days
 FORWARD TEST: only counting trades from 2026-10-09 on (35 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
@@ -29,6 +30,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 ## Opening Range Breakout (watch row 4: R:R 2, 15-min range)
 ```
+  (skipped one 7-day chunk for MES=F: no data returned)
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Opening Range Breakout, 1m bars
@@ -59,8 +61,8 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Supply & demand zones (200 EMA), 5m bars
-Max stop scaled x8.35 by typical first-15-min range 148.3 pts vs MES 17.8 pts: HA 66.75 pts, ORB 100.25 pts
-Data: MNQ=F (937 new bars added to bars_mnq_5m.json)
+Max stop scaled x7.80 by typical first-15-min range 148.3 pts vs MES 19.0 pts: HA 62.5 pts, ORB 93.75 pts
+Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
       2026-07-30 to 2026-11-27 (NY time), 85 trading days
 FORWARD TEST: only counting trades from 2026-10-12 on (34 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
@@ -90,7 +92,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Data: MES=F (937 new bars added to bars_5m.json)
+Data: MES=F (0 new bars added to bars_5m.json)
       2026-07-30 to 2026-11-27 (NY time), 85 trading days
 FORWARD TEST: only counting trades from 2026-10-12 on (34 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
@@ -191,11 +193,12 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 ## Previous 1-hour candle continuation - MNQ, 1-min (watch row 0: his rules, 2R + break-even at 1.5R) - started 2026-10-12
 ```
+  (skipped one 7-day chunk for MNQ=F: no data returned)
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
 Max stop scaled x7.89 by typical first-15-min range 157.8 pts vs MES 20.0 pts: HA 63 pts, ORB 94.75 pts
-Data: MNQ=F (4657 new bars added to bars_mnq_1m.json)
+Data: MNQ=F (0 new bars added to bars_mnq_1m.json)
       2026-09-09 to 2026-11-27 (NY time), 56 trading days
 FORWARD TEST: only counting trades from 2026-10-12 on (34 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
@@ -219,6 +222,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 ## ORB on MNQ (watch row 4: R:R 2, 15-min range)
 ```
+  (skipped one 7-day chunk for MNQ=F: no data returned)
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Opening Range Breakout, 1m bars
@@ -330,6 +334,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 ## Previous 1-hour candle continuation on MES, 1-min (watch row 0: his rules)
 ```
+  (skipped one 7-day chunk for MES=F: no data returned)
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
@@ -357,6 +362,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 ## ORB + 200 EMA trend + skip choppy - MES, 1-min (watch filter: ema+chop)
 ```
+  (skipped one 7-day chunk for MES=F: no data returned)
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Opening Range Breakout, 1m bars
@@ -386,6 +392,7 @@ without cutting the trade count so far that the result is just luck.
 
 ## ORB + 200 EMA trend + skip choppy - MNQ, 1-min (watch filter: ema+chop)
 ```
+  (skipped one 7-day chunk for MNQ=F: no data returned)
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Opening Range Breakout, 1m bars
@@ -475,6 +482,7 @@ without cutting the trade count so far that the result is just luck.
 
 ## Previous 1-hour candle + 200 EMA trend - MNQ, 1-min (watch filter: ema)
 ```
+  (skipped one 7-day chunk for MNQ=F: no data returned)
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
@@ -505,6 +513,7 @@ without cutting the trade count so far that the result is just luck.
 
 ## Previous 1-hour candle + 200 EMA trend - MES, 1-min (watch filter: ema)
 ```
+  (skipped one 7-day chunk for MES=F: no data returned)
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
@@ -540,7 +549,7 @@ without cutting the trade count so far that the result is just luck.
 Market: QQQ (Nasdaq-100 ETF), $100 account = 0.140 shares (fractional), $0.14 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
 Max stop scaled x0.19 by typical first-15-min range 3.6 pts vs MES 19.0 pts: HA 1.5 pts, ORB 2.25 pts
-Data: QQQ (697 new bars added to bars_qqq_5m.json)
+Data: QQQ (1 new bars added to bars_qqq_5m.json)
       2026-07-31 to 2026-11-27 (NY time), 84 trading days
 FORWARD TEST: only counting trades from 2026-10-26 on (24 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
@@ -568,7 +577,7 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: SPY (S&P 500 ETF), $100 account = 0.131 shares (fractional), $0.13 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
 Max stop scaled x0.10 by typical first-15-min range 1.8 pts vs MES 19.0 pts: HA 0.75 pts, ORB 1.25 pts
-Data: SPY (683 new bars added to bars_spy_5m.json)
+Data: SPY (1 new bars added to bars_spy_5m.json)
       2026-07-31 to 2026-11-27 (NY time), 84 trading days
 FORWARD TEST: only counting trades from 2026-10-26 on (24 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
