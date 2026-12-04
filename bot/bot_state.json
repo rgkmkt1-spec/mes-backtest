@@ -12,7 +12,7 @@
     "gone": 0
   },
   "SPY": {
-    "status": "open",
+    "status": "closed",
     "traded": "SPY",
     "side": "long",
     "signalEntry": 730.7000024414062,
