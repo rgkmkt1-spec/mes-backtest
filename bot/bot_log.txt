@@ -236,3 +236,5 @@
 2026-12-04T17:30:18.536Z [12:30 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
 2026-12-04T17:41:05.786Z [12:41 NY] SPY: EXIT (stop) - sold SPY @ 729.412 | P&L $-0.15
 2026-12-04T21:00:05.056Z [16:00 NY] After 4 PM - done for today
+2026-12-07T14:15:20.607Z [09:15 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
+2026-12-07T17:30:05.011Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
