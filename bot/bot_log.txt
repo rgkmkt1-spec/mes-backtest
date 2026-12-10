@@ -251,3 +251,7 @@
 2026-12-09T17:30:19.660Z [12:30 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
 2026-12-09T19:25:06.509Z [14:25 NY] SPY: today's signal already finished before the bot saw it (stop, entered 2026-12-09 14:10 @ 719.76, exited 2026-12-09 14:10 @ 718.7) - skipped
 2026-12-09T21:00:05.057Z [16:00 NY] After 4 PM - done for today
+2026-12-10T14:15:25.307Z [09:15 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
+2026-12-10T14:37:05.877Z [09:37 NY] QQQ: today's signal already finished before the bot saw it (stop (gap), entered 2026-12-10 09:35 @ 651.0299780273438, exited 2026-12-10 09:36 @ 653.4100854492187) - skipped
+2026-12-10T14:47:05.921Z [09:47 NY] SPY: today's signal already finished before the bot saw it (target, entered 2026-12-10 09:45 @ 723.51001953125, exited 2026-12-10 09:46 @ 720.39) - skipped
+2026-12-10T17:30:05.016Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
