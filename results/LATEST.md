@@ -1,27 +1,27 @@
-# MES forward test - 2026-12-05 4:55 PM ET
+# MES forward test - 2026-12-12 6:52 AM ET
 
 ## Heikin Ashi pullback (watch row 0: R:R 1, start 09:30)
 ```
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Heikin Ashi pullback, 1m bars
-Data: MES=F (1 new bars added to bars_1m.json)
-      2026-09-10 to 2026-12-04 (NY time), 60 trading days
-FORWARD TEST: only counting trades from 2026-10-09 on (40 trading days so far)
+Data: MES=F (6851 new bars added to bars_1m.json)
+      2026-09-10 to 2026-12-11 (NY time), 65 trading days
+FORWARD TEST: only counting trades from 2026-10-09 on (45 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬───────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant       │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼───────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1   │ 'start 09:30' │ 54     │ '33'  │ '-426.75' │ '0.48'        │ '464.75' │ 6        │ '-289.25'               │
-│ 1       │ 1   │ 'start 09:45' │ 51     │ '33'  │ '-369.50' │ '0.49'        │ '407.50' │ 5        │ '-283.25'               │
-│ 2       │ 1.5 │ 'start 09:30' │ 53     │ '30'  │ '-309.75' │ '0.64'        │ '387.75' │ 4        │ '-254.75'               │
-│ 3       │ 1.5 │ 'start 09:45' │ 51     │ '31'  │ '-223.25' │ '0.71'        │ '327.75' │ 5        │ '-154.50'               │
-│ 4       │ 2   │ 'start 09:30' │ 50     │ '20'  │ '-513.75' │ '0.47'        │ '629.25' │ 4        │ '-448.75'               │
-│ 5       │ 2   │ 'start 09:45' │ 48     │ '23'  │ '-352.25' │ '0.58'        │ '467.75' │ 5        │ '-271.00'               │
+│ 0       │ 1   │ 'start 09:30' │ 62     │ '39'  │ '-337.75' │ '0.62'        │ '469.75' │ 6        │ '-200.25'               │
+│ 1       │ 1   │ 'start 09:45' │ 59     │ '39'  │ '-279.25' │ '0.65'        │ '411.25' │ 5        │ '-193.00'               │
+│ 2       │ 1.5 │ 'start 09:30' │ 60     │ '32'  │ '-315.00' │ '0.68'        │ '392.75' │ 4        │ '-260.00'               │
+│ 3       │ 1.5 │ 'start 09:45' │ 58     │ '33'  │ '-227.25' │ '0.75'        │ '327.75' │ 5        │ '-158.50'               │
+│ 4       │ 2   │ 'start 09:30' │ 57     │ '23'  │ '-476.50' │ '0.57'        │ '638.00' │ 4        │ '-411.50'               │
+│ 5       │ 2   │ 'start 09:45' │ 55     │ '25'  │ '-313.75' │ '0.68'        │ '475.25' │ 5        │ '-232.50'               │
 └─────────┴─────┴───────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 307 trades to trades_ha_1m_since_2026-10-09.csv
+Saved 351 trades to trades_ha_1m_since_2026-10-09.csv
 "Same-bar" = trades where one 1m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -33,8 +33,8 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Opening Range Breakout, 1m bars
 Data: MES=F (0 new bars added to bars_1m.json)
-      2026-09-10 to 2026-12-04 (NY time), 60 trading days
-FORWARD TEST: only counting trades from 2026-10-09 on (40 trading days so far)
+      2026-09-10 to 2026-12-11 (NY time), 65 trading days
+FORWARD TEST: only counting trades from 2026-10-09 on (45 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
@@ -59,27 +59,27 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Supply & demand zones (200 EMA), 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
-Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+Max stop scaled x8.12 by typical first-15-min range 158.3 pts vs MES 19.5 pts: HA 65 pts, ORB 97.5 pts
+Data: MNQ=F (1375 new bars added to bars_mnq_5m.json)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
-┌─────────┬────────┬────────────────┬────────┬───────┬───────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
-│ (index) │ R:R    │ Variant        │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
-├─────────┼────────┼────────────────┼────────┼───────┼───────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
-│ 0       │ 'push' │ '30-min chart' │ 9      │ '44'  │ '1837.00' │ '3.43'        │ '389.00'  │ 0        │ '1837.00'               │
-│ 1       │ 2      │ '30-min chart' │ 9      │ '44'  │ '2391.50' │ '4.17'        │ '350.50'  │ 0        │ '2391.50'               │
-│ 2       │ 3      │ '30-min chart' │ 9      │ '44'  │ '2296.50' │ '4.04'        │ '389.00'  │ 0        │ '2296.50'               │
-│ 3       │ 'push' │ '15-min chart' │ 16     │ '44'  │ '1386.00' │ '2.29'        │ '301.00'  │ 0        │ '1386.00'               │
-│ 4       │ 2      │ '15-min chart' │ 16     │ '44'  │ '43.00'   │ '1.04'        │ '411.50'  │ 0        │ '43.00'                 │
-│ 5       │ 3      │ '15-min chart' │ 16     │ '44'  │ '553.00'  │ '1.52'        │ '340.50'  │ 0        │ '553.00'                │
-│ 6       │ 'push' │ '5-min chart'  │ 46     │ '28'  │ '121.00'  │ '1.04'        │ '1212.00' │ 0        │ '121.00'                │
-│ 7       │ 2      │ '5-min chart'  │ 46     │ '28'  │ '-890.50' │ '0.72'        │ '1279.00' │ 1        │ '-620.00'               │
-│ 8       │ 3      │ '5-min chart'  │ 46     │ '26'  │ '-525.00' │ '0.84'        │ '1367.00' │ 0        │ '-525.00'               │
-└─────────┴────────┴────────────────┴────────┴───────┴───────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
+┌─────────┬────────┬────────────────┬────────┬───────┬────────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
+│ (index) │ R:R    │ Variant        │ Trades │ Win % │ Net $      │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
+├─────────┼────────┼────────────────┼────────┼───────┼────────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
+│ 0       │ 'push' │ '30-min chart' │ 12     │ '50'  │ '2992.50'  │ '4.41'        │ '361.50'  │ 0        │ '2992.50'               │
+│ 1       │ 2      │ '30-min chart' │ 12     │ '50'  │ '3220.00'  │ '4.67'        │ '323.00'  │ 0        │ '3220.00'               │
+│ 2       │ 3      │ '30-min chart' │ 12     │ '50'  │ '2878.50'  │ '4.28'        │ '361.50'  │ 0        │ '2878.50'               │
+│ 3       │ 'push' │ '15-min chart' │ 20     │ '35'  │ '471.00'   │ '1.27'        │ '808.00'  │ 0        │ '471.00'                │
+│ 4       │ 2      │ '15-min chart' │ 20     │ '35'  │ '-421.00'  │ '0.76'        │ '590.50'  │ 0        │ '-421.00'               │
+│ 5       │ 3      │ '15-min chart' │ 20     │ '35'  │ '188.00'   │ '1.11'        │ '572.50'  │ 0        │ '188.00'                │
+│ 6       │ 'push' │ '5-min chart'  │ 55     │ '25'  │ '-548.50'  │ '0.86'        │ '1383.00' │ 0        │ '-548.50'               │
+│ 7       │ 2      │ '5-min chart'  │ 55     │ '29'  │ '-1094.50' │ '0.71'        │ '1356.50' │ 1        │ '-824.00'               │
+│ 8       │ 3      │ '5-min chart'  │ 55     │ '27'  │ '-625.00'  │ '0.84'        │ '1443.00' │ 0        │ '-625.00'               │
+└─────────┴────────┴────────────────┴────────┴───────┴────────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
 
-Saved 213 trades to trades_mnq_sd_5m_since_2026-10-12.csv
+Saved 261 trades to trades_mnq_sd_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -90,23 +90,23 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+Data: MES=F (1375 new bars added to bars_5m.json)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬────────────┬────────┬───────┬────────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant    │ Trades │ Win % │ Net $      │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────┼────────┼───────┼────────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'breakout' │ 30     │ '43'  │ '252.50'   │ '1.21'        │ '467.50'  │ 0        │ '252.50'                │
-│ 1       │ 2   │ 'breakout' │ 30     │ '40'  │ '577.50'   │ '1.46'        │ '534.50'  │ 0        │ '577.50'                │
-│ 2       │ 1.5 │ 'retest'   │ 26     │ '31'  │ '-83.25'   │ '0.89'        │ '315.75'  │ 0        │ '-83.25'                │
-│ 3       │ 2   │ 'retest'   │ 26     │ '23'  │ '-157.00'  │ '0.83'        │ '446.75'  │ 0        │ '-157.00'               │
-│ 4       │ 1.5 │ 'sweep'    │ 27     │ '26'  │ '-1007.75' │ '0.28'        │ '1025.00' │ 2        │ '-926.50'               │
-│ 5       │ 2   │ 'sweep'    │ 27     │ '22'  │ '-1021.50' │ '0.30'        │ '1096.50' │ 1        │ '-967.75'               │
+│ 0       │ 1.5 │ 'breakout' │ 33     │ '42'  │ '259.00'   │ '1.19'        │ '467.75'  │ 0        │ '259.00'                │
+│ 1       │ 2   │ 'breakout' │ 33     │ '39'  │ '631.50'   │ '1.45'        │ '610.25'  │ 0        │ '631.50'                │
+│ 2       │ 1.5 │ 'retest'   │ 32     │ '34'  │ '288.50'   │ '1.32'        │ '317.00'  │ 0        │ '288.50'                │
+│ 3       │ 2   │ 'retest'   │ 32     │ '25'  │ '132.25'   │ '1.12'        │ '448.00'  │ 0        │ '132.25'                │
+│ 4       │ 1.5 │ 'sweep'    │ 30     │ '30'  │ '-911.25'  │ '0.37'        │ '980.25'  │ 2        │ '-833.75'               │
+│ 5       │ 2   │ 'sweep'    │ 30     │ '20'  │ '-1188.75' │ '0.26'        │ '1226.75' │ 1        │ '-1135.00'              │
 └─────────┴─────┴────────────┴────────┴───────┴────────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
 
-Saved 166 trades to trades_ldn_5m_since_2026-10-12.csv
+Saved 190 trades to trades_ldn_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -118,17 +118,17 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Previous-day high/low break & retest + daily 9/21 EMA trend, 5m bars
 Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬───────────────────────────┬────────┬───────┬──────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant                   │ Trades │ Win % │ Net $    │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼───────────────────────────┼────────┼───────┼──────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'with daily trend filter' │ 8      │ '63'  │ '426.50' │ '2.74'        │ '146.50' │ 0        │ '426.50'                │
-│ 1       │ 1.5 │ 'no trend filter'         │ 20     │ '50'  │ '258.75' │ '1.31'        │ '402.50' │ 0        │ '258.75'                │
-│ 2       │ 2   │ 'with daily trend filter' │ 8      │ '63'  │ '655.25' │ '3.68'        │ '146.50' │ 0        │ '655.25'                │
-│ 3       │ 2   │ 'no trend filter'         │ 20     │ '40'  │ '468.75' │ '1.53'        │ '402.50' │ 0        │ '468.75'                │
+│ 0       │ 1.5 │ 'with daily trend filter' │ 7      │ '57'  │ '178.50' │ '1.73'        │ '146.50' │ 0        │ '178.50'                │
+│ 1       │ 1.5 │ 'no trend filter'         │ 21     │ '48'  │ '189.25' │ '1.21'        │ '402.50' │ 0        │ '189.25'                │
+│ 2       │ 2   │ 'with daily trend filter' │ 7      │ '57'  │ '323.50' │ '2.32'        │ '146.50' │ 0        │ '323.50'                │
+│ 3       │ 2   │ 'no trend filter'         │ 21     │ '38'  │ '390.50' │ '1.41'        │ '402.50' │ 0        │ '390.50'                │
 └─────────┴─────┴───────────────────────────┴────────┴───────┴──────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
 Saved 56 trades to trades_pdh_5m_since_2026-10-12.csv
@@ -142,22 +142,22 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Previous-day high/low break & retest + daily 9/21 EMA trend, 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
+Max stop scaled x8.01 by typical first-15-min range 158.3 pts vs MES 19.8 pts: HA 64 pts, ORB 96.25 pts
 Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬───────────────────────────┬────────┬───────┬──────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant                   │ Trades │ Win % │ Net $    │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼───────────────────────────┼────────┼───────┼──────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'with daily trend filter' │ 4      │ '75'  │ '386.00' │ '3.30'        │ '168.00' │ 0        │ '386.00'                │
-│ 1       │ 1.5 │ 'no trend filter'         │ 11     │ '55'  │ '268.00' │ '1.33'        │ '721.00' │ 0        │ '268.00'                │
-│ 2       │ 2   │ 'with daily trend filter' │ 4      │ '75'  │ '573.00' │ '4.41'        │ '168.00' │ 0        │ '573.00'                │
-│ 3       │ 2   │ 'no trend filter'         │ 11     │ '55'  │ '633.50' │ '1.78'        │ '721.00' │ 0        │ '633.50'                │
+│ 0       │ 1.5 │ 'with daily trend filter' │ 5      │ '60'  │ '292.50' │ '2.10'        │ '266.00' │ 0        │ '292.50'                │
+│ 1       │ 1.5 │ 'no trend filter'         │ 14     │ '43'  │ '-58.00' │ '0.95'        │ '872.00' │ 0        │ '-58.00'                │
+│ 2       │ 2   │ 'with daily trend filter' │ 5      │ '60'  │ '481.00' │ '2.81'        │ '266.00' │ 0        │ '481.00'                │
+│ 3       │ 2   │ 'no trend filter'         │ 14     │ '43'  │ '308.50' │ '1.27'        │ '812.50' │ 0        │ '308.50'                │
 └─────────┴─────┴───────────────────────────┴────────┴───────┴──────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 30 trades to trades_mnq_pdh_5m_since_2026-10-12.csv
+Saved 38 trades to trades_mnq_pdh_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -168,22 +168,22 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: First-candle range break with a fair value gap, then gap retest (5m data), 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
+Max stop scaled x8.01 by typical first-15-min range 158.3 pts vs MES 19.8 pts: HA 64 pts, ORB 96.25 pts
 Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
-┌─────────┬─────┬────────────────────────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
-│ (index) │ R:R │ Variant                                                │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
-├─────────┼─────┼────────────────────────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
-│ 0       │ 3   │ 'SCALP: 5-min range, 1-min gap, engulf entry (his 3R)' │ 8      │ '13'  │ '-731.50' │ '0.44'        │ '1065.00' │ 0        │ '-731.50'               │
-│ 1       │ 2   │ 'SCALP: same, 2R'                                      │ 8      │ '13'  │ '-921.00' │ '0.29'        │ '1065.00' │ 0        │ '-921.00'               │
-│ 2       │ 2   │ 'DAY: 15-min range, 5-min gap, limit entry (his 2R)'   │ 14     │ '29'  │ '-986.50' │ '0.63'        │ '1127.50' │ 0        │ '-986.50'               │
-│ 3       │ 3   │ 'DAY: same, 3R'                                        │ 14     │ '29'  │ '-952.50' │ '0.64'        │ '1125.50' │ 0        │ '-952.50'               │
-└─────────┴─────┴────────────────────────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
+┌─────────┬─────┬────────────────────────────────────────────────────────┬────────┬───────┬────────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
+│ (index) │ R:R │ Variant                                                │ Trades │ Win % │ Net $      │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
+├─────────┼─────┼────────────────────────────────────────────────────────┼────────┼───────┼────────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
+│ 0       │ 3   │ 'SCALP: 5-min range, 1-min gap, engulf entry (his 3R)' │ 8      │ '13'  │ '-729.50'  │ '0.44'        │ '1063.00' │ 0        │ '-729.50'               │
+│ 1       │ 2   │ 'SCALP: same, 2R'                                      │ 8      │ '13'  │ '-919.00'  │ '0.29'        │ '1063.00' │ 0        │ '-919.00'               │
+│ 2       │ 2   │ 'DAY: 15-min range, 5-min gap, limit entry (his 2R)'   │ 16     │ '25'  │ '-1319.00' │ '0.56'        │ '1319.00' │ 0        │ '-1319.00'              │
+│ 3       │ 3   │ 'DAY: same, 3R'                                        │ 16     │ '25'  │ '-1286.50' │ '0.57'        │ '1317.00' │ 0        │ '-1286.50'              │
+└─────────┴─────┴────────────────────────────────────────────────────────┴────────┴───────┴────────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
 
-Saved 44 trades to trades_mnq_fvgo_5m_since_2026-10-12.csv
+Saved 48 trades to trades_mnq_fvgo_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -194,22 +194,22 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
-Max stop scaled x7.81 by typical first-15-min range 158.3 pts vs MES 20.3 pts: HA 62.5 pts, ORB 93.75 pts
-Data: MNQ=F (1 new bars added to bars_mnq_1m.json)
-      2026-09-09 to 2026-12-04 (NY time), 61 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+Max stop scaled x7.38 by typical first-15-min range 164.3 pts vs MES 22.3 pts: HA 59 pts, ORB 88.5 pts
+Data: MNQ=F (6850 new bars added to bars_mnq_1m.json)
+      2026-09-09 to 2026-12-11 (NY time), 66 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
-┌─────────┬─────┬───────────────────────────────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
-│ (index) │ R:R │ Variant                                                       │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
-├─────────┼─────┼───────────────────────────────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 2   │ '2R, break-even at 1.5R, current hour must agree (his rules)' │ 52     │ '40'  │ '968.00'  │ '1.38'        │ '462.50' │ 0        │ '968.00'                │
-│ 1       │ 2   │ '2R, no break-even move'                                      │ 52     │ '40'  │ '661.50'  │ '1.23'        │ '591.50' │ 0        │ '661.50'                │
-│ 2       │ 1.5 │ '1.5R, no break-even move'                                    │ 52     │ '48'  │ '560.50'  │ '1.22'        │ '498.50' │ 0        │ '560.50'                │
-│ 3       │ 2   │ '2R + break-even, no current-hour check'                      │ 94     │ '40'  │ '1934.50' │ '1.46'        │ '711.00' │ 0        │ '1934.50'               │
-└─────────┴─────┴───────────────────────────────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
+┌─────────┬─────┬───────────────────────────────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
+│ (index) │ R:R │ Variant                                                       │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
+├─────────┼─────┼───────────────────────────────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
+│ 0       │ 2   │ '2R, break-even at 1.5R, current hour must agree (his rules)' │ 57     │ '37'  │ '251.50'  │ '1.08'        │ '778.00'  │ 0        │ '251.50'                │
+│ 1       │ 2   │ '2R, no break-even move'                                      │ 57     │ '37'  │ '-55.00'  │ '0.98'        │ '1018.00' │ 0        │ '-55.00'                │
+│ 2       │ 1.5 │ '1.5R, no break-even move'                                    │ 57     │ '44'  │ '-99.00'  │ '0.97'        │ '740.50'  │ 0        │ '-99.00'                │
+│ 3       │ 2   │ '2R + break-even, no current-hour check'                      │ 103    │ '39'  │ '1261.50' │ '1.26'        │ '713.50'  │ 0        │ '1261.50'               │
+└─────────┴─────┴───────────────────────────────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
 
-Saved 250 trades to trades_mnq_hr1_1m_since_2026-10-12.csv
+Saved 274 trades to trades_mnq_hr1_1m_since_2026-10-12.csv
 "Same-bar" = trades where one 1m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -222,24 +222,24 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Opening Range Breakout, 1m bars
-Max stop scaled x7.81 by typical first-15-min range 158.3 pts vs MES 20.3 pts: HA 62.5 pts, ORB 93.75 pts
+Max stop scaled x7.38 by typical first-15-min range 164.3 pts vs MES 22.3 pts: HA 59 pts, ORB 88.5 pts
 Data: MNQ=F (0 new bars added to bars_mnq_1m.json)
-      2026-09-09 to 2026-12-04 (NY time), 61 trading days
-FORWARD TEST: only counting trades from 2026-10-09 on (40 trading days so far)
+      2026-09-09 to 2026-12-11 (NY time), 66 trading days
+FORWARD TEST: only counting trades from 2026-10-09 on (45 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant        │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1   │ '15-min range' │ 15     │ '40'  │ '-649.50' │ '0.55'        │ '772.50' │ 0        │ '-649.50'               │
-│ 1       │ 1   │ '30-min range' │ 9      │ '33'  │ '-575.00' │ '0.42'        │ '715.50' │ 0        │ '-575.00'               │
-│ 2       │ 1.5 │ '15-min range' │ 15     │ '40'  │ '-409.00' │ '0.72'        │ '722.00' │ 0        │ '-409.00'               │
-│ 3       │ 1.5 │ '30-min range' │ 9      │ '33'  │ '-528.50' │ '0.47'        │ '574.00' │ 0        │ '-528.50'               │
-│ 4       │ 2   │ '15-min range' │ 15     │ '33'  │ '-364.00' │ '0.76'        │ '722.00' │ 0        │ '-364.00'               │
-│ 5       │ 2   │ '30-min range' │ 9      │ '33'  │ '-388.00' │ '0.61'        │ '444.00' │ 0        │ '-388.00'               │
+│ 0       │ 1   │ '15-min range' │ 13     │ '46'  │ '-276.00' │ '0.74'        │ '579.50' │ 0        │ '-276.00'               │
+│ 1       │ 1   │ '30-min range' │ 7      │ '43'  │ '-201.50' │ '0.67'        │ '451.00' │ 0        │ '-201.50'               │
+│ 2       │ 1.5 │ '15-min range' │ 13     │ '46'  │ '-35.00'  │ '0.97'        │ '579.50' │ 0        │ '-35.00'                │
+│ 3       │ 1.5 │ '30-min range' │ 7      │ '43'  │ '-155.00' │ '0.75'        │ '444.00' │ 0        │ '-155.00'               │
+│ 4       │ 2   │ '15-min range' │ 13     │ '38'  │ '10.00'   │ '1.01'        │ '579.50' │ 0        │ '10.00'                 │
+│ 5       │ 2   │ '30-min range' │ 7      │ '43'  │ '-14.50'  │ '0.98'        │ '444.00' │ 0        │ '-14.50'                │
 └─────────┴─────┴────────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 72 trades to trades_mnq_orb_1m_since_2026-10-09.csv
+Saved 60 trades to trades_mnq_orb_1m_since_2026-10-09.csv
 "Same-bar" = trades where one 1m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -251,25 +251,25 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Supply & demand zones (200 EMA), 5m bars
 Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬────────┬────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R    │ Variant        │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼────────┼────────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 'push' │ '30-min chart' │ 5      │ '40'  │ '743.75'  │ '7.08'        │ '74.00'  │ 0        │ '743.75'                │
-│ 1       │ 2      │ '30-min chart' │ 5      │ '40'  │ '898.75'  │ '8.35'        │ '74.00'  │ 0        │ '898.75'                │
-│ 2       │ 3      │ '30-min chart' │ 5      │ '40'  │ '865.00'  │ '8.08'        │ '74.00'  │ 0        │ '865.00'                │
-│ 3       │ 'push' │ '15-min chart' │ 17     │ '12'  │ '-607.75' │ '0.36'        │ '653.25' │ 0        │ '-607.75'               │
-│ 4       │ 2      │ '15-min chart' │ 17     │ '12'  │ '-802.75' │ '0.16'        │ '848.25' │ 0        │ '-802.75'               │
-│ 5       │ 3      │ '15-min chart' │ 17     │ '12'  │ '-802.75' │ '0.16'        │ '848.25' │ 0        │ '-802.75'               │
-│ 6       │ 'push' │ '5-min chart'  │ 51     │ '31'  │ '956.75'  │ '1.73'        │ '229.75' │ 0        │ '956.75'                │
-│ 7       │ 2      │ '5-min chart'  │ 51     │ '33'  │ '885.50'  │ '1.63'        │ '361.75' │ 1        │ '943.00'                │
-│ 8       │ 3      │ '5-min chart'  │ 51     │ '27'  │ '588.00'  │ '1.37'        │ '689.25' │ 1        │ '664.25'                │
+│ 0       │ 'push' │ '30-min chart' │ 8      │ '25'  │ '576.50'  │ '2.97'        │ '153.50' │ 0        │ '576.50'                │
+│ 1       │ 2      │ '30-min chart' │ 8      │ '25'  │ '730.25'  │ '3.49'        │ '153.50' │ 0        │ '730.25'                │
+│ 2       │ 3      │ '30-min chart' │ 8      │ '25'  │ '695.25'  │ '3.37'        │ '153.50' │ 0        │ '695.25'                │
+│ 3       │ 'push' │ '15-min chart' │ 22     │ '18'  │ '-627.75' │ '0.45'        │ '779.75' │ 0        │ '-627.75'               │
+│ 4       │ 2      │ '15-min chart' │ 22     │ '18'  │ '-717.75' │ '0.37'        │ '887.25' │ 0        │ '-717.75'               │
+│ 5       │ 3      │ '15-min chart' │ 22     │ '14'  │ '-840.25' │ '0.32'        │ '891.75' │ 0        │ '-840.25'               │
+│ 6       │ 'push' │ '5-min chart'  │ 62     │ '32'  │ '1126.00' │ '1.71'        │ '236.00' │ 0        │ '1126.00'               │
+│ 7       │ 2      │ '5-min chart'  │ 62     │ '35'  │ '998.50'  │ '1.58'        │ '380.50' │ 1        │ '1056.00'               │
+│ 8       │ 3      │ '5-min chart'  │ 62     │ '29'  │ '488.50'  │ '1.25'        │ '756.50' │ 1        │ '564.75'                │
 └─────────┴────────┴────────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 219 trades to trades_sd_5m_since_2026-10-12.csv
+Saved 276 trades to trades_sd_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -280,24 +280,24 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
+Max stop scaled x8.01 by typical first-15-min range 158.3 pts vs MES 19.8 pts: HA 64 pts, ORB 96.25 pts
 Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬────────────┬────────┬───────┬───────────┬───────────────┬───────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant    │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $  │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────┼────────┼───────┼───────────┼───────────────┼───────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'breakout' │ 31     │ '39'  │ '-7.50'   │ '1.00'        │ '1442.50' │ 0        │ '-7.50'                 │
-│ 1       │ 2   │ 'breakout' │ 31     │ '35'  │ '40.50'   │ '1.01'        │ '1442.50' │ 0        │ '40.50'                 │
-│ 2       │ 1.5 │ 'retest'   │ 21     │ '38'  │ '-163.50' │ '0.91'        │ '886.50'  │ 0        │ '-163.50'               │
-│ 3       │ 2   │ 'retest'   │ 21     │ '38'  │ '406.00'  │ '1.22'        │ '814.50'  │ 0        │ '406.00'                │
-│ 4       │ 1.5 │ 'sweep'    │ 28     │ '54'  │ '397.50'  │ '1.21'        │ '1144.50' │ 2        │ '702.00'                │
-│ 5       │ 2   │ 'sweep'    │ 28     │ '46'  │ '378.50'  │ '1.18'        │ '1302.50' │ 1        │ '505.00'                │
+│ 0       │ 1.5 │ 'breakout' │ 35     │ '34'  │ '-870.50' │ '0.81'        │ '2315.50' │ 0        │ '-870.50'               │
+│ 1       │ 2   │ 'breakout' │ 35     │ '31'  │ '-820.00' │ '0.83'        │ '2315.50' │ 0        │ '-820.00'               │
+│ 2       │ 1.5 │ 'retest'   │ 24     │ '33'  │ '-499.00' │ '0.77'        │ '892.00'  │ 0        │ '-499.00'               │
+│ 3       │ 2   │ 'retest'   │ 24     │ '33'  │ '70.50'   │ '1.03'        │ '819.50'  │ 0        │ '70.50'                 │
+│ 4       │ 1.5 │ 'sweep'    │ 32     │ '50'  │ '161.00'  │ '1.07'        │ '1214.00' │ 3        │ '596.00'                │
+│ 5       │ 2   │ 'sweep'    │ 32     │ '44'  │ '219.00'  │ '1.08'        │ '1497.50' │ 1        │ '351.50'                │
 └─────────┴─────┴────────────┴────────┴───────┴───────────┴───────────────┴───────────┴──────────┴─────────────────────────┘
 
-Saved 160 trades to trades_mnq_ldn_5m_since_2026-10-12.csv
+Saved 182 trades to trades_mnq_ldn_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -309,20 +309,20 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: First-candle range break with a fair value gap, then gap retest (5m data), 5m bars
 Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬────────────────────────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant                                                │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────────────────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 3   │ 'SCALP: 5-min range, 1-min gap, engulf entry (his 3R)' │ 8      │ '13'  │ '-332.25' │ '0.30'        │ '476.50' │ 0        │ '-332.25'               │
-│ 1       │ 2   │ 'SCALP: same, 2R'                                      │ 8      │ '25'  │ '55.25'   │ '1.13'        │ '267.50' │ 0        │ '55.25'                 │
-│ 2       │ 2   │ 'DAY: 15-min range, 5-min gap, limit entry (his 2R)'   │ 18     │ '28'  │ '-616.00' │ '0.52'        │ '839.50' │ 0        │ '-616.00'               │
-│ 3       │ 3   │ 'DAY: same, 3R'                                        │ 18     │ '28'  │ '-299.75' │ '0.76'        │ '637.00' │ 0        │ '-299.75'               │
+│ 0       │ 3   │ 'SCALP: 5-min range, 1-min gap, engulf entry (his 3R)' │ 10     │ '10'  │ '-480.00' │ '0.23'        │ '541.00' │ 0        │ '-480.00'               │
+│ 1       │ 2   │ 'SCALP: same, 2R'                                      │ 10     │ '20'  │ '-87.50'  │ '0.84'        │ '277.25' │ 0        │ '-87.50'                │
+│ 2       │ 2   │ 'DAY: 15-min range, 5-min gap, limit entry (his 2R)'   │ 19     │ '26'  │ '-688.00' │ '0.49'        │ '840.75' │ 0        │ '-688.00'               │
+│ 3       │ 3   │ 'DAY: same, 3R'                                        │ 19     │ '26'  │ '-371.75' │ '0.72'        │ '638.25' │ 0        │ '-371.75'               │
 └─────────┴─────┴────────────────────────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 52 trades to trades_fvgo_5m_since_2026-10-12.csv
+Saved 58 trades to trades_fvgo_5m_since_2026-10-12.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -334,20 +334,20 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
 Data: MES=F (0 new bars added to bars_1m.json)
-      2026-09-10 to 2026-12-04 (NY time), 60 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-09-10 to 2026-12-11 (NY time), 65 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 ┌─────────┬─────┬───────────────────────────────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant                                                       │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼───────────────────────────────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 2   │ '2R, break-even at 1.5R, current hour must agree (his rules)' │ 27     │ '30'  │ '-116.50' │ '0.82'        │ '427.00' │ 0        │ '-116.50'               │
-│ 1       │ 2   │ '2R, no break-even move'                                      │ 27     │ '30'  │ '-192.75' │ '0.74'        │ '456.75' │ 0        │ '-192.75'               │
-│ 2       │ 1.5 │ '1.5R, no break-even move'                                    │ 27     │ '41'  │ '-104.00' │ '0.84'        │ '427.00' │ 0        │ '-104.00'               │
-│ 3       │ 2   │ '2R + break-even, no current-hour check'                      │ 55     │ '36'  │ '80.00'   │ '1.06'        │ '391.75' │ 0        │ '80.00'                 │
+│ 0       │ 2   │ '2R, break-even at 1.5R, current hour must agree (his rules)' │ 31     │ '29'  │ '-200.75' │ '0.75'        │ '427.00' │ 0        │ '-200.75'               │
+│ 1       │ 2   │ '2R, no break-even move'                                      │ 31     │ '32'  │ '-170.75' │ '0.80'        │ '456.75' │ 0        │ '-170.75'               │
+│ 2       │ 1.5 │ '1.5R, no break-even move'                                    │ 31     │ '42'  │ '-117.00' │ '0.85'        │ '427.00' │ 0        │ '-117.00'               │
+│ 3       │ 2   │ '2R + break-even, no current-hour check'                      │ 65     │ '38'  │ '278.75'  │ '1.19'        │ '391.75' │ 0        │ '278.75'                │
 └─────────┴─────┴───────────────────────────────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 136 trades to trades_hr1_1m_since_2026-10-12.csv
+Saved 158 trades to trades_hr1_1m_since_2026-10-12.csv
 "Same-bar" = trades where one 1m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -361,8 +361,8 @@ the last column shows the result if they had all been wins (best case). Truth is
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Opening Range Breakout, 1m bars
 Data: MES=F (0 new bars added to bars_1m.json)
-      2026-09-10 to 2026-12-04 (NY time), 60 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-09-10 to 2026-12-11 (NY time), 65 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: 15-min range (R:R 2)
@@ -389,10 +389,10 @@ without cutting the trade count so far that the result is just luck.
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Opening Range Breakout, 1m bars
-Max stop scaled x7.81 by typical first-15-min range 158.3 pts vs MES 20.3 pts: HA 62.5 pts, ORB 93.75 pts
+Max stop scaled x7.38 by typical first-15-min range 164.3 pts vs MES 22.3 pts: HA 59 pts, ORB 88.5 pts
 Data: MNQ=F (0 new bars added to bars_mnq_1m.json)
-      2026-09-09 to 2026-12-04 (NY time), 61 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-09-09 to 2026-12-11 (NY time), 66 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: 15-min range (R:R 2)
@@ -400,14 +400,14 @@ Filter test on the forward-test row: 15-min range (R:R 2)
 ┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬───────────┬───────────────┬──────────┐
 │ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $     │ Profit factor │ Max DD $ │
 ├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼───────────┼───────────────┼──────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 14     │ 100    │ '36'  │ '-176.00' │ '0.87'        │ '579.50' │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 7      │ 50     │ '43'  │ '42.00'   │ '1.07'        │ '410.50' │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 2      │ 14     │ '50'  │ '-108.50' │ '0.30'        │ '154.00' │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 12     │ 86     │ '42'  │ '134.50'  │ '1.13'        │ '450.00' │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 2      │ 14     │ '100' │ '375.50'  │ 'inf'         │ '0.00'   │
-│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 1      │ 7      │ '100' │ '45.50'   │ 'inf'         │ '0.00'   │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 1      │ 7      │ '100' │ '45.50'   │ 'inf'         │ '0.00'   │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 14     │ 100    │ '36'  │ '-176.00' │ '0.87'        │ '579.50' │
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 13     │ 100    │ '38'  │ '10.00'   │ '1.01'        │ '579.50' │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 7      │ 54     │ '43'  │ '42.50'   │ '1.07'        │ '410.50' │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 2      │ 15     │ '50'  │ '-108.50' │ '0.30'        │ '154.00' │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 11     │ 85     │ '45'  │ '320.50'  │ '1.37'        │ '450.00' │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 2      │ 15     │ '100' │ '375.50'  │ 'inf'         │ '0.00'   │
+│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 1      │ 8      │ '100' │ '45.50'   │ 'inf'         │ '0.00'   │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 1      │ 8      │ '100' │ '45.50'   │ 'inf'         │ '0.00'   │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 13     │ 100    │ '38'  │ '10.00'   │ '1.01'        │ '579.50' │
 └─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴───────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
@@ -420,24 +420,24 @@ without cutting the trade count so far that the result is just luck.
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
 Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: sweep (R:R 1.5)
 
-┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬────────────┬───────────────┬───────────┐
-│ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $      │ Profit factor │ Max DD $  │
-├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼────────────┼───────────────┼───────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 27     │ 100    │ '26'  │ '-1007.75' │ '0.28'        │ '1025.00' │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 3      │ 11     │ '0'   │ '-276.00'  │ '0.00'        │ '276.00'  │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 7      │ 26     │ '14'  │ '-225.25'  │ '0.24'        │ '225.25'  │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 9      │ 33     │ '11'  │ '-925.50'  │ '0.04'        │ '967.25'  │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 13     │ 48     │ '38'  │ '-347.25'  │ '0.44'        │ '450.25'  │
-│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 1      │ 4      │ '0'   │ '-78.25'   │ '0.00'        │ '78.25'   │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 2      │ 7      │ '0'   │ '-89.00'   │ '0.00'        │ '89.00'   │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 27     │ 100    │ '26'  │ '-1007.75' │ '0.28'        │ '1025.00' │
-└─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴────────────┴───────────────┴───────────┘
+┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬───────────┬───────────────┬──────────┐
+│ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $     │ Profit factor │ Max DD $ │
+├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼───────────┼───────────────┼──────────┤
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 30     │ 100    │ '30'  │ '-911.25' │ '0.37'        │ '980.25' │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 3      │ 10     │ '0'   │ '-277.25' │ '0.00'        │ '277.25' │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 8      │ 27     │ '25'  │ '-163.50' │ '0.43'        │ '215.25' │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 9      │ 30     │ '22'  │ '-759.25' │ '0.16'        │ '900.25' │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 15     │ 50     │ '33'  │ '-471.25' │ '0.37'        │ '574.25' │
+│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 1      │ 3      │ '0'   │ '-78.25'  │ '0.00'        │ '78.25'  │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 3      │ 10     │ '0'   │ '-149.75' │ '0.00'        │ '149.75' │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 30     │ 100    │ '30'  │ '-911.25' │ '0.37'        │ '980.25' │
+└─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴───────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
 
@@ -448,10 +448,10 @@ without cutting the trade count so far that the result is just luck.
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
+Max stop scaled x8.01 by typical first-15-min range 158.3 pts vs MES 19.8 pts: HA 64 pts, ORB 96.25 pts
 Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: sweep (R:R 1.5)
@@ -459,14 +459,14 @@ Filter test on the forward-test row: sweep (R:R 1.5)
 ┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬───────────┬───────────────┬───────────┐
 │ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $     │ Profit factor │ Max DD $  │
 ├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼───────────┼───────────────┼───────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 28     │ 100    │ '54'  │ '397.50'  │ '1.21'        │ '1144.50' │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 2      │ 7      │ '50'  │ '-16.00'  │ '0.82'        │ '91.00'   │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 3      │ 11     │ '33'  │ '-212.50' │ '0.26'        │ '287.50'  │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 9      │ 32     │ '33'  │ '-320.50' │ '0.72'        │ '765.50'  │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 10     │ 36     │ '60'  │ '114.00'  │ '1.23'        │ '505.00'  │
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 32     │ 100    │ '50'  │ '161.00'  │ '1.07'        │ '1214.00' │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 2      │ 6      │ '50'  │ '-13.50'  │ '0.85'        │ '90.00'   │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 5      │ 16     │ '20'  │ '-537.50' │ '0.12'        │ '614.00'  │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 11     │ 34     │ '36'  │ '-362.50' │ '0.74'        │ '980.00'  │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 10     │ 31     │ '60'  │ '106.50'  │ '1.21'        │ '508.00'  │
 │ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 0      │ 0      │ '-'   │ '0.00'    │ '0.00'        │ '0.00'    │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 1      │ 4      │ '0'   │ '-205.50' │ '0.00'        │ '205.50'  │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 28     │ 100    │ '54'  │ '397.50'  │ '1.21'        │ '1144.50' │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 1      │ 3      │ '0'   │ '-205.00' │ '0.00'        │ '205.00'  │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 32     │ 100    │ '50'  │ '161.00'  │ '1.07'        │ '1214.00' │
 └─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴───────────┴───────────────┴───────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
@@ -478,26 +478,26 @@ without cutting the trade count so far that the result is just luck.
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
-Max stop scaled x7.81 by typical first-15-min range 158.3 pts vs MES 20.3 pts: HA 62.5 pts, ORB 93.75 pts
+Max stop scaled x7.38 by typical first-15-min range 164.3 pts vs MES 22.3 pts: HA 59 pts, ORB 88.5 pts
 Data: MNQ=F (0 new bars added to bars_mnq_1m.json)
-      2026-09-09 to 2026-12-04 (NY time), 61 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-09-09 to 2026-12-11 (NY time), 66 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: 2R, break-even at 1.5R, current hour must agree (his rules) (R:R 2)
 
-┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬───────────┬───────────────┬──────────┐
-│ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $     │ Profit factor │ Max DD $ │
-├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼───────────┼───────────────┼──────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 52     │ 100    │ '40'  │ '968.00'  │ '1.38'        │ '462.50' │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 36     │ 69     │ '44'  │ '908.00'  │ '1.47'        │ '504.50' │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 30     │ 58     │ '37'  │ '430.50'  │ '1.28'        │ '613.00' │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 37     │ 71     │ '46'  │ '1078.50' │ '1.63'        │ '291.00' │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 15     │ 29     │ '33'  │ '42.00'   │ '1.05'        │ '222.00' │
-│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 11     │ 21     │ '36'  │ '13.50'   │ '1.02'        │ '237.50' │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 12     │ 23     │ '33'  │ '162.00'  │ '1.28'        │ '238.50' │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 48     │ 92     │ '42'  │ '1063.50' │ '1.45'        │ '462.50' │
-└─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴───────────┴───────────────┴──────────┘
+┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬──────────┬───────────────┬──────────┐
+│ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $    │ Profit factor │ Max DD $ │
+├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼──────────┼───────────────┼──────────┤
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 57     │ 100    │ '37'  │ '251.50' │ '1.08'        │ '778.00' │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 40     │ 70     │ '40'  │ '239.00' │ '1.10'        │ '826.00' │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 31     │ 54     │ '32'  │ '-36.50' │ '0.98'        │ '614.00' │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 41     │ 72     │ '41'  │ '516.50' │ '1.25'        │ '461.50' │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 18     │ 32     │ '33'  │ '-12.50' │ '0.99'        │ '322.00' │
+│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 13     │ 23     │ '38'  │ '4.50'   │ '1.00'        │ '402.50' │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 13     │ 23     │ '31'  │ '118.00' │ '1.19'        │ '238.50' │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 53     │ 93     │ '38'  │ '347.00' │ '1.12'        │ '704.50' │
+└─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴──────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
 
@@ -509,8 +509,8 @@ without cutting the trade count so far that the result is just luck.
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: Previous 1-hour candle bias + 1m counter-trend failure (lower high / higher low), break of swing, 1m bars
 Data: MES=F (0 new bars added to bars_1m.json)
-      2026-09-10 to 2026-12-04 (NY time), 60 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-09-10 to 2026-12-11 (NY time), 65 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Filter test on the forward-test row: 2R, break-even at 1.5R, current hour must agree (his rules) (R:R 2)
@@ -518,14 +518,14 @@ Filter test on the forward-test row: 2R, break-even at 1.5R, current hour must a
 ┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬───────────┬───────────────┬──────────┐
 │ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $     │ Profit factor │ Max DD $ │
 ├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼───────────┼───────────────┼──────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 27     │ 100    │ '30'  │ '-116.50' │ '0.82'        │ '427.00' │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 20     │ 74     │ '25'  │ '-120.00' │ '0.75'        │ '333.00' │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 16     │ 59     │ '25'  │ '-144.50' │ '0.64'        │ '234.00' │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 23     │ 85     │ '26'  │ '-176.00' │ '0.69'        │ '427.00' │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 14     │ 52     │ '29'  │ '-190.50' │ '0.58'        │ '337.25' │
-│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 9      │ 33     │ '22'  │ '-133.00' │ '0.55'        │ '235.75' │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 9      │ 33     │ '44'  │ '9.50'    │ '1.04'        │ '137.25' │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 25     │ 93     │ '32'  │ '-60.00'  │ '0.90'        │ '370.50' │
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 31     │ 100    │ '29'  │ '-200.75' │ '0.75'        │ '427.00' │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 24     │ 77     │ '25'  │ '-204.25' │ '0.66'        │ '333.00' │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 18     │ 58     │ '28'  │ '-169.75' │ '0.63'        │ '234.00' │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 27     │ 87     │ '26'  │ '-260.25' │ '0.63'        │ '427.00' │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 15     │ 48     │ '27'  │ '-251.25' │ '0.51'        │ '337.25' │
+│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 10     │ 32     │ '20'  │ '-193.75' │ '0.45'        │ '235.75' │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 10     │ 32     │ '40'  │ '-51.25'  │ '0.84'        │ '137.25' │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 29     │ 94     │ '31'  │ '-144.25' │ '0.80'        │ '370.50' │
 └─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴───────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
@@ -539,24 +539,24 @@ without cutting the trade count so far that the result is just luck.
 
 Market: QQQ (Nasdaq-100 ETF), $100 account = 0.140 shares (fractional), $0.14 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x0.18 by typical first-15-min range 3.6 pts vs MES 19.5 pts: HA 1.5 pts, ORB 2.25 pts
-Data: QQQ (1 new bars added to bars_qqq_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+Max stop scaled x0.19 by typical first-15-min range 3.8 pts vs MES 19.8 pts: HA 1.5 pts, ORB 2.25 pts
+Data: QQQ (913 new bars added to bars_qqq_5m.json)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 ┌─────────┬─────┬────────────┬────────┬───────┬─────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant    │ Trades │ Win % │ Net $   │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────┼────────┼───────┼─────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'breakout' │ 19     │ '26'  │ '-2.59' │ '0.50'        │ '3.00'   │ 0        │ '-2.59'                 │
-│ 1       │ 2   │ 'breakout' │ 19     │ '26'  │ '-1.71' │ '0.67'        │ '2.25'   │ 0        │ '-1.71'                 │
-│ 2       │ 1.5 │ 'retest'   │ 16     │ '50'  │ '1.27'  │ '1.81'        │ '0.62'   │ 2        │ '1.47'                  │
-│ 3       │ 2   │ 'retest'   │ 16     │ '50'  │ '2.21'  │ '2.41'        │ '0.52'   │ 2        │ '2.45'                  │
-│ 4       │ 1.5 │ 'sweep'    │ 20     │ '50'  │ '0.07'  │ '1.03'        │ '2.06'   │ 0        │ '0.07'                  │
-│ 5       │ 2   │ 'sweep'    │ 20     │ '40'  │ '-0.66' │ '0.79'        │ '2.32'   │ 0        │ '-0.66'                 │
+│ 0       │ 1.5 │ 'breakout' │ 23     │ '26'  │ '-3.58' │ '0.44'        │ '3.99'   │ 0        │ '-3.58'                 │
+│ 1       │ 2   │ 'breakout' │ 23     │ '26'  │ '-2.66' │ '0.58'        │ '3.20'   │ 0        │ '-2.66'                 │
+│ 2       │ 1.5 │ 'retest'   │ 18     │ '50'  │ '1.21'  │ '1.60'        │ '0.74'   │ 1        │ '1.25'                  │
+│ 3       │ 2   │ 'retest'   │ 18     │ '44'  │ '1.46'  │ '1.64'        │ '0.86'   │ 1        │ '1.51'                  │
+│ 4       │ 1.5 │ 'sweep'    │ 22     │ '45'  │ '-0.21' │ '0.93'        │ '2.05'   │ 1        │ '0.01'                  │
+│ 5       │ 2   │ 'sweep'    │ 22     │ '36'  │ '-0.94' │ '0.72'        │ '2.31'   │ 0        │ '-0.94'                 │
 └─────────┴─────┴────────────┴────────┴───────┴─────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 110 trades to trades_qqq_ldn_5m_since_2026-10-26.csv
+Saved 126 trades to trades_qqq_ldn_5m_since_2026-10-26.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -567,24 +567,24 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: SPY (S&P 500 ETF), $100 account = 0.131 shares (fractional), $0.13 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.5 pts: HA 0.75 pts, ORB 1.25 pts
-Data: SPY (1 new bars added to bars_spy_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.8 pts: HA 0.75 pts, ORB 1.25 pts
+Data: SPY (898 new bars added to bars_spy_5m.json)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 ┌─────────┬─────┬────────────┬────────┬───────┬─────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant    │ Trades │ Win % │ Net $   │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼────────────┼────────┼───────┼─────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'breakout' │ 21     │ '43'  │ '0.82'  │ '1.43'        │ '1.23'   │ 0        │ '0.82'                  │
-│ 1       │ 2   │ 'breakout' │ 21     │ '43'  │ '1.74'  │ '1.90'        │ '1.23'   │ 0        │ '1.74'                  │
-│ 2       │ 1.5 │ 'retest'   │ 21     │ '33'  │ '-0.53' │ '0.75'        │ '0.95'   │ 0        │ '-0.53'                 │
-│ 3       │ 2   │ 'retest'   │ 21     │ '19'  │ '-1.01' │ '0.58'        │ '1.26'   │ 0        │ '-1.01'                 │
-│ 4       │ 1.5 │ 'sweep'    │ 18     │ '39'  │ '-1.50' │ '0.42'        │ '1.91'   │ 0        │ '-1.50'                 │
-│ 5       │ 2   │ 'sweep'    │ 18     │ '33'  │ '-1.82' │ '0.33'        │ '2.13'   │ 0        │ '-1.82'                 │
+│ 0       │ 1.5 │ 'breakout' │ 25     │ '48'  │ '1.10'  │ '1.47'        │ '1.53'   │ 0        │ '1.10'                  │
+│ 1       │ 2   │ 'breakout' │ 25     │ '40'  │ '1.59'  │ '1.62'        │ '1.70'   │ 0        │ '1.59'                  │
+│ 2       │ 1.5 │ 'retest'   │ 26     │ '35'  │ '0.02'  │ '1.01'        │ '1.24'   │ 0        │ '0.02'                  │
+│ 3       │ 2   │ 'retest'   │ 26     │ '23'  │ '-0.22' │ '0.92'        │ '1.36'   │ 0        │ '-0.22'                 │
+│ 4       │ 1.5 │ 'sweep'    │ 22     │ '45'  │ '-0.71' │ '0.73'        │ '1.80'   │ 0        │ '-0.71'                 │
+│ 5       │ 2   │ 'sweep'    │ 22     │ '32'  │ '-1.55' │ '0.48'        │ '2.01'   │ 0        │ '-1.55'                 │
 └─────────┴─────┴────────────┴────────┴───────┴─────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 120 trades to trades_spy_ldn_5m_since_2026-10-26.csv
+Saved 146 trades to trades_spy_ldn_5m_since_2026-10-26.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -595,10 +595,10 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: QQQ (Nasdaq-100 ETF), $100 account = 0.140 shares (fractional), $0.14 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x0.18 by typical first-15-min range 3.6 pts vs MES 19.5 pts: HA 1.5 pts, ORB 2.25 pts
+Max stop scaled x0.19 by typical first-15-min range 3.8 pts vs MES 19.8 pts: HA 1.5 pts, ORB 2.25 pts
 Data: QQQ (1 new bars added to bars_qqq_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 Filter test on the forward-test row: sweep (R:R 1.5)
@@ -606,14 +606,14 @@ Filter test on the forward-test row: sweep (R:R 1.5)
 ┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬─────────┬───────────────┬──────────┐
 │ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $   │ Profit factor │ Max DD $ │
 ├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼─────────┼───────────────┼──────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 20     │ 100    │ '50'  │ '0.07'  │ '1.03'        │ '2.06'   │
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 22     │ 100    │ '45'  │ '-0.21' │ '0.93'        │ '2.05'   │
 │ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 0      │ 0      │ '-'   │ '0.00'  │ '0.00'        │ '0.00'   │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 6      │ 30     │ '67'  │ '0.78'  │ '2.45'        │ '0.54'   │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 5      │ 25     │ '20'  │ '-0.89' │ '0.30'        │ '1.08'   │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 7      │ 35     │ '57'  │ '-0.18' │ '0.78'        │ '0.81'   │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 8      │ 36     │ '50'  │ '0.49'  │ '1.58'        │ '0.54'   │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 5      │ 23     │ '20'  │ '-0.88' │ '0.31'        │ '1.07'   │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 7      │ 32     │ '57'  │ '-0.17' │ '0.79'        │ '0.81'   │
 │ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 0      │ 0      │ '-'   │ '0.00'  │ '0.00'        │ '0.00'   │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 3      │ 15     │ '67'  │ '0.11'  │ '1.48'        │ '0.22'   │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 20     │ 100    │ '50'  │ '0.07'  │ '1.03'        │ '2.06'   │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 3      │ 14     │ '67'  │ '0.11'  │ '1.50'        │ '0.22'   │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 22     │ 100    │ '45'  │ '-0.21' │ '0.93'        │ '2.05'   │
 └─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴─────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
@@ -625,10 +625,10 @@ without cutting the trade count so far that the result is just luck.
 
 Market: SPY (S&P 500 ETF), $100 account = 0.131 shares (fractional), $0.13 per $1 move
 Strategy: 3AM-9:30 range: breakout / retest / sweep (5-min), 5m bars
-Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.5 pts: HA 0.75 pts, ORB 1.25 pts
+Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.8 pts: HA 0.75 pts, ORB 1.25 pts
 Data: SPY (1 new bars added to bars_spy_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 Filter test on the forward-test row: sweep (R:R 1.5)
@@ -636,14 +636,14 @@ Filter test on the forward-test row: sweep (R:R 1.5)
 ┌─────────┬───────────────┬───────────────────────────────────┬────────┬────────┬───────┬─────────┬───────────────┬──────────┐
 │ (index) │ Filter        │ What                              │ Trades │ Kept % │ Win % │ Net $   │ Profit factor │ Max DD $ │
 ├─────────┼───────────────┼───────────────────────────────────┼────────┼────────┼───────┼─────────┼───────────────┼──────────┤
-│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 18     │ 100    │ '39'  │ '-1.50' │ '0.42'        │ '1.91'   │
-│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 3      │ 17     │ '67'  │ '-0.03' │ '0.91'        │ '0.30'   │
-│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 6      │ 33     │ '33'  │ '-0.80' │ '0.37'        │ '1.12'   │
-│ 3       │ 'vwap'        │ 'session VWAP side'               │ 5      │ 28     │ '0'   │ '-1.74' │ '0.00'        │ '1.74'   │
-│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 9      │ 50     │ '33'  │ '-1.16' │ '0.25'        │ '1.29'   │
-│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 2      │ 11     │ '50'  │ '-0.20' │ '0.33'        │ '0.30'   │
-│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 4      │ 22     │ '0'   │ '-1.27' │ '0.00'        │ '1.27'   │
-│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 18     │ 100    │ '39'  │ '-1.50' │ '0.42'        │ '1.91'   │
+│ 0       │ 'none'        │ 'no filter (as forward-tested)'   │ 22     │ 100    │ '45'  │ '-0.71' │ '0.73'        │ '1.80'   │
+│ 1       │ 'ema'         │ '5-min 200 EMA trend'             │ 4      │ 18     │ '75'  │ '0.23'  │ '2.21'        │ '0.19'   │
+│ 2       │ 'struct'      │ '5-min swing structure trend'     │ 7      │ 32     │ '43'  │ '-0.55' │ '0.52'        │ '1.00'   │
+│ 3       │ 'vwap'        │ 'session VWAP side'               │ 6      │ 27     │ '17'  │ '-1.48' │ '0.15'        │ '1.74'   │
+│ 4       │ 'chop'        │ 'skip choppy (efficiency < 0.3)'  │ 10     │ 45     │ '30'  │ '-1.18' │ '0.25'        │ '1.19'   │
+│ 5       │ 'ema+chop'    │ '200 EMA trend + skip choppy'     │ 2      │ 9      │ '50'  │ '-0.09' │ '0.54'        │ '0.19'   │
+│ 6       │ 'struct+chop' │ 'swing structure + skip choppy'   │ 4      │ 18     │ '0'   │ '-1.15' │ '0.00'        │ '1.15'   │
+│ 7       │ '2loss'       │ 'stop for the day after 2 losses' │ 22     │ 100    │ '45'  │ '-0.71' │ '0.73'        │ '1.80'   │
 └─────────┴───────────────┴───────────────────────────────────┴────────┴────────┴───────┴─────────┴───────────────┴──────────┘
 A filter is only worth keeping if it improves profit factor on BOTH markets (and 1m + 5m where tested)
 without cutting the trade count so far that the result is just luck.
@@ -655,10 +655,10 @@ without cutting the trade count so far that the result is just luck.
 
 Market: SPY (S&P 500 ETF), $100 account = 0.131 shares (fractional), $0.13 per $1 move
 Strategy: Opening Range Breakout, 5m bars
-Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.5 pts: HA 0.75 pts, ORB 1.25 pts
+Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.8 pts: HA 0.75 pts, ORB 1.25 pts
 Data: SPY (1 new bars added to bars_spy_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 Filter test on the forward-test row: 15-min range (R:R 2)
@@ -685,10 +685,10 @@ without cutting the trade count so far that the result is just luck.
 
 Market: QQQ (Nasdaq-100 ETF), $100 account = 0.140 shares (fractional), $0.14 per $1 move
 Strategy: Opening Range Breakout, 5m bars
-Max stop scaled x0.18 by typical first-15-min range 3.6 pts vs MES 19.5 pts: HA 1.5 pts, ORB 2.25 pts
+Max stop scaled x0.19 by typical first-15-min range 3.8 pts vs MES 19.8 pts: HA 1.5 pts, ORB 2.25 pts
 Data: QQQ (1 new bars added to bars_qqq_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-10-26 on (29 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-10-26 on (34 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 Filter test on the forward-test row: 15-min range (R:R 2)
@@ -717,22 +717,22 @@ without cutting the trade count so far that the result is just luck.
 
 Market: SPY (S&P 500 ETF), $100 account = 0.131 shares (fractional), $0.13 per $1 move
 Strategy: Previous-day high/low break & retest + daily 9/21 EMA trend, 5m bars
-Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.5 pts: HA 0.75 pts, ORB 1.25 pts
+Max stop scaled x0.10 by typical first-15-min range 1.9 pts vs MES 19.8 pts: HA 0.75 pts, ORB 1.25 pts
 Data: SPY (1 new bars added to bars_spy_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-11-09 on (19 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-11-09 on (24 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
 ┌─────────┬─────┬───────────────────────────┬────────┬───────┬────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
 │ (index) │ R:R │ Variant                   │ Trades │ Win % │ Net $  │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
 ├─────────┼─────┼───────────────────────────┼────────┼───────┼────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
 │ 0       │ 1.5 │ 'with daily trend filter' │ 6      │ '50'  │ '0.89' │ '3.06'        │ '0.35'   │ 0        │ '0.89'                  │
-│ 1       │ 1.5 │ 'no trend filter'         │ 11     │ '45'  │ '0.61' │ '1.47'        │ '0.78'   │ 0        │ '0.61'                  │
+│ 1       │ 1.5 │ 'no trend filter'         │ 12     │ '42'  │ '0.49' │ '1.35'        │ '0.78'   │ 0        │ '0.49'                  │
 │ 2       │ 2   │ 'with daily trend filter' │ 6      │ '50'  │ '1.33' │ '4.08'        │ '0.35'   │ 0        │ '1.33'                  │
-│ 3       │ 2   │ 'no trend filter'         │ 11     │ '45'  │ '1.30' │ '2.02'        │ '0.78'   │ 0        │ '1.30'                  │
+│ 3       │ 2   │ 'no trend filter'         │ 12     │ '42'  │ '1.19' │ '1.85'        │ '0.78'   │ 0        │ '1.19'                  │
 └─────────┴─────┴───────────────────────────┴────────┴───────┴────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 34 trades to trades_spy_pdh_5m_since_2026-11-09.csv
+Saved 36 trades to trades_spy_pdh_5m_since_2026-11-09.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -743,22 +743,22 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: QQQ (Nasdaq-100 ETF), $100 account = 0.140 shares (fractional), $0.14 per $1 move
 Strategy: Previous-day high/low break & retest + daily 9/21 EMA trend, 5m bars
-Max stop scaled x0.18 by typical first-15-min range 3.6 pts vs MES 19.5 pts: HA 1.5 pts, ORB 2.25 pts
+Max stop scaled x0.19 by typical first-15-min range 3.8 pts vs MES 19.8 pts: HA 1.5 pts, ORB 2.25 pts
 Data: QQQ (1 new bars added to bars_qqq_5m.json)
-      2026-07-31 to 2026-12-04 (NY time), 89 trading days
-FORWARD TEST: only counting trades from 2026-11-09 on (19 trading days so far)
+      2026-07-31 to 2026-12-11 (NY time), 94 trading days
+FORWARD TEST: only counting trades from 2026-11-09 on (24 trading days so far)
 Costs: $0 commission + 1 cent slippage per share on entries and stops (all $ figures are for a $100 account)
 
-┌─────────┬─────┬───────────────────────────┬────────┬───────┬────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
-│ (index) │ R:R │ Variant                   │ Trades │ Win % │ Net $  │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
-├─────────┼─────┼───────────────────────────┼────────┼───────┼────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
-│ 0       │ 1.5 │ 'with daily trend filter' │ 3      │ '67'  │ '0.24' │ '1.90'        │ '0.27'   │ 0        │ '0.24'                  │
-│ 1       │ 1.5 │ 'no trend filter'         │ 5      │ '60'  │ '0.21' │ '1.30'        │ '0.69'   │ 0        │ '0.21'                  │
-│ 2       │ 2   │ 'with daily trend filter' │ 3      │ '67'  │ '0.41' │ '2.53'        │ '0.27'   │ 0        │ '0.41'                  │
-│ 3       │ 2   │ 'no trend filter'         │ 5      │ '60'  │ '0.51' │ '1.73'        │ '0.69'   │ 0        │ '0.51'                  │
-└─────────┴─────┴───────────────────────────┴────────┴───────┴────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
+┌─────────┬─────┬───────────────────────────┬────────┬───────┬─────────┬───────────────┬──────────┬──────────┬─────────────────────────┐
+│ (index) │ R:R │ Variant                   │ Trades │ Win % │ Net $   │ Profit factor │ Max DD $ │ Same-bar │ Net $ if same-bar = win │
+├─────────┼─────┼───────────────────────────┼────────┼───────┼─────────┼───────────────┼──────────┼──────────┼─────────────────────────┤
+│ 0       │ 1.5 │ 'with daily trend filter' │ 4      │ '50'  │ '0.08'  │ '1.19'        │ '0.27'   │ 0        │ '0.08'                  │
+│ 1       │ 1.5 │ 'no trend filter'         │ 8      │ '38'  │ '-0.48' │ '0.65'        │ '1.16'   │ 0        │ '-0.48'                 │
+│ 2       │ 2   │ 'with daily trend filter' │ 4      │ '50'  │ '0.26'  │ '1.59'        │ '0.27'   │ 0        │ '0.26'                  │
+│ 3       │ 2   │ 'no trend filter'         │ 8      │ '38'  │ '-0.18' │ '0.87'        │ '1.09'   │ 0        │ '-0.18'                 │
+└─────────┴─────┴───────────────────────────┴────────┴───────┴─────────┴───────────────┴──────────┴──────────┴─────────────────────────┘
 
-Saved 16 trades to trades_qqq_pdh_5m_since_2026-11-09.csv
+Saved 24 trades to trades_qqq_pdh_5m_since_2026-11-09.csv
 "Same-bar" = trades where one 5m candle touched BOTH stop and target. Counted as losses (worst case);
 the last column shows the result if they had all been wins (best case). Truth is somewhere in between.
 
@@ -771,24 +771,24 @@ the last column shows the result if they had all been wins (best case). Truth is
 
 Market: MNQ (Micro E-mini Nasdaq-100), $2 per point
 Strategy: First-candle range break with a fair value gap, then gap retest (5m data), 5m bars
-Max stop scaled x7.67 by typical first-15-min range 149.5 pts vs MES 19.5 pts: HA 61.25 pts, ORB 92 pts
+Max stop scaled x8.01 by typical first-15-min range 158.3 pts vs MES 19.8 pts: HA 64 pts, ORB 96.25 pts
 Data: MNQ=F (0 new bars added to bars_mnq_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Exit test on the forward-test row: DAY: 15-min range, 5-min gap, limit entry (his 2R) (R:R 2)
 
-┌─────────┬──────────┬─────────────────────────────────────┬────────┬───────┬───────────┬───────────────┬───────────┬──────────────┐
-│ (index) │ Exit     │ What                                │ Trades │ Win % │ Net $     │ Profit factor │ Max DD $  │ Best trade $ │
-├─────────┼──────────┼─────────────────────────────────────┼────────┼───────┼───────────┼───────────────┼───────────┼──────────────┤
-│ 0       │ 'fixed'  │ 'strategy exit (as forward-tested)' │ 14     │ '29'  │ '-986.50' │ '0.63'        │ '1127.50' │ '622.00'     │
-│ 1       │ 'be'     │ 'same target, break-even at +1R'    │ 14     │ '29'  │ '-787.00' │ '0.68'        │ '928.00'  │ '622.00'     │
-│ 2       │ 'trim'   │ 'half off at +1R, rest to target'   │ 14     │ '36'  │ '-905.75' │ '0.63'        │ '933.25'  │ '466.00'     │
-│ 3       │ 'runner' │ 'half off at +1R, rest trails 1R'   │ 14     │ '36'  │ '-997.00' │ '0.60'        │ '1024.50' │ '430.00'     │
-│ 4       │ 'trail'  │ 'no target, trail 1R after +1R'     │ 14     │ '36'  │ '-969.50' │ '0.61'        │ '1110.50' │ '543.50'     │
-│ 5       │ 'hold'   │ 'no target, hold to end of day'     │ 14     │ '29'  │ '-952.50' │ '0.64'        │ '1125.50' │ '656.00'     │
-└─────────┴──────────┴─────────────────────────────────────┴────────┴───────┴───────────┴───────────────┴───────────┴──────────────┘
+┌─────────┬──────────┬─────────────────────────────────────┬────────┬───────┬────────────┬───────────────┬───────────┬──────────────┐
+│ (index) │ Exit     │ What                                │ Trades │ Win % │ Net $      │ Profit factor │ Max DD $  │ Best trade $ │
+├─────────┼──────────┼─────────────────────────────────────┼────────┼───────┼────────────┼───────────────┼───────────┼──────────────┤
+│ 0       │ 'fixed'  │ 'strategy exit (as forward-tested)' │ 16     │ '25'  │ '-1319.00' │ '0.56'        │ '1319.00' │ '622.00'     │
+│ 1       │ 'be'     │ 'same target, break-even at +1R'    │ 16     │ '25'  │ '-1119.50' │ '0.60'        │ '1119.50' │ '622.00'     │
+│ 2       │ 'trim'   │ 'half off at +1R, rest to target'   │ 16     │ '31'  │ '-1238.25' │ '0.56'        │ '1238.25' │ '466.00'     │
+│ 3       │ 'runner' │ 'half off at +1R, rest trails 1R'   │ 16     │ '31'  │ '-1329.50' │ '0.52'        │ '1329.50' │ '430.00'     │
+│ 4       │ 'trail'  │ 'no target, trail 1R after +1R'     │ 16     │ '31'  │ '-1302.00' │ '0.53'        │ '1302.00' │ '543.50'     │
+│ 5       │ 'hold'   │ 'no target, hold to end of day'     │ 16     │ '25'  │ '-1286.50' │ '0.57'        │ '1317.00' │ '654.50'     │
+└─────────┴──────────┴─────────────────────────────────────┴────────┴───────┴────────────┴───────────────┴───────────┴──────────────┘
 An exit is only worth switching to if it beats the strategy exit on BOTH markets (and 1m + 5m where tested).
 
 ```
@@ -799,8 +799,8 @@ An exit is only worth switching to if it beats the strategy exit on BOTH markets
 Market: MES (Micro E-mini S&P 500), $5 per point
 Strategy: First-candle range break with a fair value gap, then gap retest (5m data), 5m bars
 Data: MES=F (0 new bars added to bars_5m.json)
-      2026-07-30 to 2026-12-04 (NY time), 90 trading days
-FORWARD TEST: only counting trades from 2026-10-12 on (39 trading days so far)
+      2026-07-30 to 2026-12-11 (NY time), 95 trading days
+FORWARD TEST: only counting trades from 2026-10-12 on (44 trading days so far)
 Costs: $2 round-trip commission + 1 tick slippage on entries and stops
 
 Exit test on the forward-test row: DAY: 15-min range, 5-min gap, limit entry (his 2R) (R:R 2)
@@ -808,12 +808,12 @@ Exit test on the forward-test row: DAY: 15-min range, 5-min gap, limit entry (hi
 ┌─────────┬──────────┬─────────────────────────────────────┬────────┬───────┬────────────┬───────────────┬───────────┬──────────────┐
 │ (index) │ Exit     │ What                                │ Trades │ Win % │ Net $      │ Profit factor │ Max DD $  │ Best trade $ │
 ├─────────┼──────────┼─────────────────────────────────────┼────────┼───────┼────────────┼───────────────┼───────────┼──────────────┤
-│ 0       │ 'fixed'  │ 'strategy exit (as forward-tested)' │ 18     │ '28'  │ '-616.00'  │ '0.52'        │ '839.50'  │ '238.00'     │
-│ 1       │ 'be'     │ 'same target, break-even at +1R'    │ 18     │ '22'  │ '-493.50'  │ '0.56'        │ '717.00'  │ '238.00'     │
-│ 2       │ 'trim'   │ 'half off at +1R, rest to target'   │ 18     │ '39'  │ '-501.63'  │ '0.55'        │ '668.25'  │ '178.00'     │
-│ 3       │ 'runner' │ 'half off at +1R, rest trails 1R'   │ 18     │ '33'  │ '-827.88'  │ '0.38'        │ '960.13'  │ '194.25'     │
-│ 4       │ 'trail'  │ 'no target, trail 1R after +1R'     │ 18     │ '28'  │ '-1146.00' │ '0.31'        │ '1300.75' │ '270.50'     │
-│ 5       │ 'hold'   │ 'no target, hold to end of day'     │ 18     │ '22'  │ '-1183.50' │ '0.35'        │ '1458.25' │ '335.50'     │
+│ 0       │ 'fixed'  │ 'strategy exit (as forward-tested)' │ 19     │ '26'  │ '-688.00'  │ '0.49'        │ '840.75'  │ '238.00'     │
+│ 1       │ 'be'     │ 'same target, break-even at +1R'    │ 19     │ '21'  │ '-565.50'  │ '0.52'        │ '718.25'  │ '238.00'     │
+│ 2       │ 'trim'   │ 'half off at +1R, rest to target'   │ 19     │ '37'  │ '-573.63'  │ '0.51'        │ '669.50'  │ '178.00'     │
+│ 3       │ 'runner' │ 'half off at +1R, rest trails 1R'   │ 19     │ '32'  │ '-899.88'  │ '0.36'        │ '961.38'  │ '194.25'     │
+│ 4       │ 'trail'  │ 'no target, trail 1R after +1R'     │ 19     │ '26'  │ '-1218.00' │ '0.30'        │ '1302.00' │ '270.50'     │
+│ 5       │ 'hold'   │ 'no target, hold to end of day'     │ 19     │ '21'  │ '-1251.75' │ '0.34'        │ '1458.25' │ '336.75'     │
 └─────────┴──────────┴─────────────────────────────────────┴────────┴───────┴────────────┴───────────────┴───────────┴──────────────┘
 An exit is only worth switching to if it beats the strategy exit on BOTH markets (and 1m + 5m where tested).
 
