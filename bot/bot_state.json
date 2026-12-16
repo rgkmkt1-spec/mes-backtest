@@ -1,25 +1,17 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "QQQ": {
-    "status": "closed",
-    "traded": "QQQ",
-    "side": "long",
-    "signalEntry": 633.6699731445312,
-    "stop": 630.62,
-    "target": 638.24,
-    "fillIn": 634.408,
-    "qty": 0.078797871,
-    "gone": 0
+    "status": "none"
   },
   "SPY": {
     "status": "closed",
     "traded": "SPY",
     "side": "long",
-    "signalEntry": 700.78001953125,
-    "stop": 699.96,
-    "target": 702.01,
-    "fillIn": 700.902,
-    "qty": 0.071322381,
+    "signalEntry": 691.8500268554687,
+    "stop": 690.82,
+    "target": 693.4,
+    "fillIn": 691.336,
+    "qty": 0.072309267,
     "gone": 0
   }
 }
