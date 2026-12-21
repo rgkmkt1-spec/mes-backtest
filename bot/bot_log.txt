@@ -298,3 +298,6 @@
 2026-12-18T17:30:05.051Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
 2026-12-18T17:30:24.309Z [12:30 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
 2026-12-18T21:00:05.035Z [16:00 NY] After 4 PM - done for today
+2026-12-21T14:15:25.115Z [09:15 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
+2026-12-21T14:42:07.329Z [09:42 NY] SPY: ENTER short via SH - bought 1.475588877 @ 33.878 | SPY stop 733.46, target 726.11 | signal bar 09:40 | sweep of 3AM high 731.75, reclaimed (range 727.39-731.75)
+2026-12-21T17:30:05.007Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
