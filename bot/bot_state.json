@@ -4,7 +4,7 @@
     "status": "none"
   },
   "SPY": {
-    "status": "open",
+    "status": "closed",
     "traded": "SH",
     "side": "short",
     "signalEntry": 730.520029296875,
