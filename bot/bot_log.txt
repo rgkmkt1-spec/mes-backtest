@@ -309,3 +309,5 @@
 2026-12-22T14:55:06.629Z [09:55 NY] QQQ: EXIT (stop) - sold QQQ @ 666.558 | P&L $-0.05
 2026-12-22T14:57:06.028Z [09:57 NY] SPY: today's signal already finished before the bot saw it (stop, entered 2026-12-22 09:55 @ 726.8400170898437, exited 2026-12-22 09:55 @ 726.6800000000001) - skipped
 2026-12-22T17:30:05.015Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
+2026-12-22T17:30:22.655Z [12:30 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
+2026-12-22T21:00:05.024Z [16:00 NY] After 4 PM - done for today
