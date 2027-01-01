@@ -351,3 +351,5 @@
 2026-12-31T17:30:05.057Z [12:30 NY] Reached 12:30 - handing over to the afternoon run (open trades stay open)
 2026-12-31T17:30:32.879Z [12:30 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
 2026-12-31T21:00:05.011Z [16:00 NY] After 4 PM - done for today
+2027-01-01T14:15:21.167Z [09:15 NY] Bot started: QQQ + SPY, $50 each, Alpaca PAPER
+2027-01-01T14:31:05.503Z [09:31 NY] Market closed today (holiday?) - exiting
